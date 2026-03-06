@@ -1,0 +1,20 @@
+{
+  "name": "audit-management-monorepo",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:web": "turbo run dev --filter web",
+    "dev:api": "turbo run dev --filter api",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "format": "turbo run format"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "turbo": "^1.10.16",
+    "pnpm": "^8.15.5"
+  }
+}
